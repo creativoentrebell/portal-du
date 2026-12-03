@@ -4538,12 +4538,12 @@
     },
     {
       "id": "p0486",
-      "nombre": "Rubor 04",
+      "nombre": "Iluminador 04",
       "referencia": "04",
       "precio": 6000,
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
-      "descripcion": "Rubor decorativo para maquillaje.",
+      "descripcion": "Iluminador para maquillaje.",
       "imagen": "img/accesorios/04 2.webp",
       "agotado": false
     },
