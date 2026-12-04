@@ -832,7 +832,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "Cluster con glue.",
       "imagen": "img/pestanas/REF DFGLUE08.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0061",
@@ -2274,7 +2274,7 @@
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Depilador con punta oblicua para cejas.",
       "imagen": "img/pestanas/dep3143.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0150",
@@ -5606,7 +5606,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "",
       "imagen": "img/pestanas/3D-15_0.png",
-      "agotado": false,
+      "agotado": true,
       "precio": 7000,
       "colores": [
         "img/pestanas/3D-15_0.png",
@@ -8088,7 +8088,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "Set de pestañas cluster Laura curvatura C con pinza incluida.",
       "imagen": "img/pestanas/CSPC-05_1.png",
-      "agotado": false,
+      "agotado": true,
       "destacado": false,
       "colores": [
         "img/pestanas/CSPC-05_1.png",
