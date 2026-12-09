@@ -546,7 +546,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "Pestañas cluster classic CFC02.",
       "imagen": "img/pestanas/CFC02.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0035",
@@ -777,7 +777,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "Cluster con glue.",
       "imagen": "img/pestanas/DFGLUE03.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0056",
@@ -4107,7 +4107,7 @@
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Pincel PL13.",
       "imagen": "img/accesorios/PI 13_1.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0457",
