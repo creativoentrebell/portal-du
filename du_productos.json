@@ -2591,11 +2591,15 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional de alta precisión.",
-      "imagen": "img/pestanas/PINZA-40.webp",
+      "imagen": "img/pestanas/PINZA-40_0.png",
       "agotado": false,
       "destacado": true,
       "ducenazo": 4,
-      "historia": "img/ducenazo/PINZA-40.png"
+      "historia": "img/ducenazo/PINZA-40.png",
+      "colores": [
+        "img/pestanas/PINZA-40_0.png",
+        "img/pestanas/PINZA-40.webp"
+      ]
     },
     {
       "id": "p0182",
@@ -2605,8 +2609,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional de alta precisión.",
-      "imagen": "img/pestanas/PINZA-50.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-50_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-50_0.png",
+        "img/pestanas/PINZA-50.webp"
+      ]
     },
     {
       "id": "p0183",
@@ -2616,8 +2624,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza Nº60.",
-      "imagen": "img/pestanas/PINZA 60.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-60_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-60_0.png",
+        "img/pestanas/PINZA 60.webp"
+      ]
     },
     {
       "id": "p0184",
@@ -2627,8 +2639,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza recta de mayor precisión y calibre. Acero inoxidable de alta calidad.",
-      "imagen": "img/pestanas/PINZA-61.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-61_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-61_0.png",
+        "img/pestanas/PINZA-61.webp"
+      ]
     },
     {
       "id": "p0185",
@@ -2638,8 +2654,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza Nº63.",
-      "imagen": "img/pestanas/Pinza_63.png",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-63_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-63_0.png",
+        "img/pestanas/Pinza_63.png"
+      ]
     },
     {
       "id": "p0186",
@@ -2649,9 +2669,10 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional tipo L para volumen.",
-      "imagen": "img/pestanas/PINZA-66_1.jpeg",
+      "imagen": "img/pestanas/PINZA-66_0.png",
       "agotado": true,
       "colores": [
+        "img/pestanas/PINZA-66_0.png",
         "img/pestanas/PINZA-66_1.jpeg",
         "img/pestanas/PINZA-66_2.jpeg",
         "img/pestanas/PINZA-66_3.jpeg"
@@ -2665,8 +2686,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo L para volumen.",
-      "imagen": "img/pestanas/PINZA-64.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-64_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-64_0.png",
+        "img/pestanas/PINZA-64.webp"
+      ]
     },
     {
       "id": "p0188",
@@ -2676,8 +2701,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza Nº70.",
-      "imagen": "img/pestanas/Pinza_70.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-70_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-70_0.png",
+        "img/pestanas/Pinza_70.webp"
+      ]
     },
     {
       "id": "p0189",
@@ -2687,8 +2716,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza curva de mayor precisión y calibre. Acero inoxidable.",
-      "imagen": "img/pestanas/PINZA71.webp",
-      "agotado": true
+      "imagen": "img/pestanas/PINZA-71_0.png",
+      "agotado": true,
+      "colores": [
+        "img/pestanas/PINZA-71_0.png",
+        "img/pestanas/PINZA71.webp"
+      ]
     },
     {
       "id": "p0190",
@@ -2698,8 +2731,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional curva.",
-      "imagen": "img/pestanas/Pinza_73.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-73_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-73_0.png",
+        "img/pestanas/Pinza_73.webp"
+      ]
     },
     {
       "id": "p0191",
@@ -2709,8 +2746,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo Bent.",
-      "imagen": "img/pestanas/PINZA-75 1.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-75_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-75_0.png",
+        "img/pestanas/PINZA-75 1.webp"
+      ]
     },
     {
       "id": "p0192",
@@ -2720,8 +2761,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo hacha para crear abanicos. Liviana y de alta precisión.",
-      "imagen": "img/pestanas/PINZA-78 1.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-78_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-78_0.png",
+        "img/pestanas/PINZA-78 1.webp"
+      ]
     },
     {
       "id": "p0193",
@@ -2731,8 +2776,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza recta dorada profesional en acero inoxidable.",
-      "imagen": "img/pestanas/PINZA-80.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-80_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-80_0.png",
+        "img/pestanas/PINZA-80.webp"
+      ]
     },
     {
       "id": "p0195",
@@ -2742,8 +2791,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional tipo Bent punta larga.",
-      "imagen": "img/pestanas/PINZA-98.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-98_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-98_0.png",
+        "img/pestanas/PINZA-98.webp"
+      ]
     },
     {
       "id": "p0196",
@@ -2753,8 +2806,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo L microdentada. Mejor agarre al realizar abanicos sin partir la fibra.",
-      "imagen": "img/pestanas/PINZA-100 1.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA-100_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA-100_0.png",
+        "img/pestanas/PINZA-100 1.webp"
+      ]
     },
     {
       "id": "p0197",
@@ -2764,8 +2821,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza.",
-      "imagen": "img/pestanas/PINZA102 (2)-PhotoRoom.webp",
-      "agotado": false
+      "imagen": "img/pestanas/PINZA102_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/PINZA102_0.png",
+        "img/pestanas/PINZA102 (2)-PhotoRoom.webp"
+      ]
     },
     {
       "id": "p0198",
@@ -2775,11 +2836,15 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo hacha microdentada para abanicos más voluminosos.",
-      "imagen": "img/pestanas/PINZA-120.png",
+      "imagen": "img/pestanas/PINZA-120_0.png",
       "agotado": false,
       "destacado": true,
       "ducenazo": 4,
-      "historia": "img/ducenazo/PINZA-120.png"
+      "historia": "img/ducenazo/PINZA-120.png",
+      "colores": [
+        "img/pestanas/PINZA-120_0.png",
+        "img/pestanas/PINZA-120.png"
+      ]
     },
     {
       "id": "p0199",
@@ -2789,10 +2854,14 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo hacha con efecto polvo en punta para mejor agarre.",
-      "imagen": "img/pestanas/PINZA-120A.png",
+      "imagen": "img/pestanas/PINZA-120A_0.png",
       "agotado": false,
       "destacado": true,
-      "ducenazo": 4
+      "ducenazo": 4,
+      "colores": [
+        "img/pestanas/PINZA-120A_0.png",
+        "img/pestanas/PINZA-120A.png"
+      ]
     },
     {
       "id": "p0200",
@@ -3019,11 +3088,15 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Paleta en forma de Y para lifting de pestañas. Paquete x6 pares.",
-      "imagen": "img/pestanas/PAH02.webp",
+      "imagen": "img/pestanas/PAH02_0.png",
       "agotado": false,
       "destacado": true,
       "ducenazo": 4,
-      "historia": "img/ducenazo/PAH02.png"
+      "historia": "img/ducenazo/PAH02.png",
+      "colores": [
+        "img/pestanas/PAH02_0.png",
+        "img/pestanas/PAH02.webp"
+      ]
     },
     {
       "id": "p0221",
@@ -3033,11 +3106,15 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Herramienta para lifting de pestañas en acero.",
-      "imagen": "img/pestanas/PAH05.png",
+      "imagen": "img/pestanas/PAH05_0.png",
       "agotado": false,
       "destacado": true,
       "ducenazo": 4,
-      "historia": "img/ducenazo/PAH05.png"
+      "historia": "img/ducenazo/PAH05.png",
+      "colores": [
+        "img/pestanas/PAH05_0.png",
+        "img/pestanas/PAH05.png"
+      ]
     },
     {
       "id": "p0222",
@@ -3047,11 +3124,15 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Herramienta para lifting de pestañas en acero.",
-      "imagen": "img/pestanas/PAH06.webp",
+      "imagen": "img/pestanas/PAH06_0.png",
       "agotado": false,
       "destacado": true,
       "ducenazo": 4,
-      "historia": "img/ducenazo/PAH06.png"
+      "historia": "img/ducenazo/PAH06.png",
+      "colores": [
+        "img/pestanas/PAH06_0.png",
+        "img/pestanas/PAH06.webp"
+      ]
     },
     {
       "id": "p0223",
@@ -3061,9 +3142,10 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pluma tebori para microblading. Se vende por separado.",
-      "imagen": "img/pestanas/PLUMA1.webp",
+      "imagen": "img/pestanas/PLUMA1_0.png",
       "agotado": false,
       "colores": [
+        "img/pestanas/PLUMA1_0.png",
         "img/pestanas/PLUMA1.webp",
         "img/pestanas/PLUMA1_2.webp"
       ]
@@ -7317,9 +7399,10 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza para extensiones de pestañas.",
-      "imagen": "img/pestanas/PINZA-82_1.png",
+      "imagen": "img/pestanas/PINZA82_0.png",
       "agotado": false,
       "colores": [
+        "img/pestanas/PINZA82_0.png",
         "img/pestanas/PINZA-82_1.png",
         "img/pestanas/PINZA-82_2.png"
       ]
@@ -7332,9 +7415,10 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza profesional curva para extensiones.",
-      "imagen": "img/pestanas/PINZA-90_1.png",
+      "imagen": "img/pestanas/PINZA-90_0.png",
       "agotado": false,
       "colores": [
+        "img/pestanas/PINZA-90_0.png",
         "img/pestanas/PINZA-90_1.png",
         "img/pestanas/PINZA-90_2.png"
       ]
