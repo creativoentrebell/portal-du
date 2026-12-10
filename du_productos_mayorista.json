@@ -2996,8 +2996,12 @@
       "categoria": "Pestañas",
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Brocha para aplicar shampoo de pestañas. Ideal para limpieza antes y después del procedimiento.",
-      "imagen": "img/pestanas/BRO3270.webp",
-      "agotado": false
+      "imagen": "img/pestanas/BRO3270_0.png",
+      "agotado": false,
+      "colores": [
+        "img/pestanas/BRO3270_0.png",
+        "img/pestanas/BRO3270.webp"
+      ]
     },
     {
       "id": "p0212",
@@ -3556,8 +3560,12 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Brocha Colección Diamond BL1.",
-      "imagen": "img/accesorios/BL1.webp",
-      "agotado": true
+      "imagen": "img/accesorios/BL1_0.png",
+      "agotado": true,
+      "colores": [
+        "img/accesorios/BL1_0.png",
+        "img/accesorios/BL1.webp"
+      ]
     },
     {
       "id": "p0414",
@@ -3567,8 +3575,12 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Brocha Colección Diamond BL5.",
-      "imagen": "img/accesorios/BL5.webp",
-      "agotado": true
+      "imagen": "img/accesorios/BL5_0.png",
+      "agotado": true,
+      "colores": [
+        "img/accesorios/BL5_0.png",
+        "img/accesorios/BL5.webp"
+      ]
     },
     {
       "id": "p0415",
@@ -3578,8 +3590,12 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Brocha Colección Diamond BL6.",
-      "imagen": "img/accesorios/BL6.webp",
-      "agotado": true
+      "imagen": "img/accesorios/BL6_0.png",
+      "agotado": true,
+      "colores": [
+        "img/accesorios/BL6_0.png",
+        "img/accesorios/BL6.webp"
+      ]
     },
     {
       "id": "p0416",
@@ -3679,8 +3695,12 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Brocha Colección Diamond BL16.",
-      "imagen": "img/accesorios/BL16.webp",
-      "agotado": false
+      "imagen": "img/accesorios/BL16_0.png",
+      "agotado": false,
+      "colores": [
+        "img/accesorios/BL16_0.png",
+        "img/accesorios/BL16.webp"
+      ]
     },
     {
       "id": "p0423",
@@ -4188,8 +4208,12 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Pincel PL13.",
-      "imagen": "img/accesorios/PI 13_1.webp",
-      "agotado": true
+      "imagen": "img/accesorios/PL13_0.png",
+      "agotado": true,
+      "colores": [
+        "img/accesorios/PL13_0.png",
+        "img/accesorios/PI 13_1.webp"
+      ]
     },
     {
       "id": "p0457",
@@ -7779,9 +7803,13 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Pincel cepillo PIN3053.",
-      "imagen": "img/accesorios/PIN3053.png",
+      "imagen": "img/accesorios/PIN3053_0.png",
       "agotado": false,
-      "destacado": true
+      "destacado": true,
+      "colores": [
+        "img/accesorios/PIN3053_0.png",
+        "img/accesorios/PIN3053.png"
+      ]
     },
     {
       "id": "p0881",
@@ -7832,9 +7860,13 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Pincel PINCEP3056.",
-      "imagen": "img/accesorios/PINCEP3056.png",
+      "imagen": "img/accesorios/PINCEP3056_0.png",
       "agotado": false,
-      "destacado": true
+      "destacado": true,
+      "colores": [
+        "img/accesorios/PINCEP3056_0.png",
+        "img/accesorios/PINCEP3056.png"
+      ]
     },
     {
       "id": "p0885",
@@ -7996,9 +8028,13 @@
       "categoria": "Accesorios",
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Brocha BRO3247.",
-      "imagen": "img/accesorios/BRO3247.png",
+      "imagen": "img/accesorios/BRO3247_0.png",
       "agotado": false,
-      "destacado": true
+      "destacado": true,
+      "colores": [
+        "img/accesorios/BRO3247_0.png",
+        "img/accesorios/BRO3247.png"
+      ]
     },
     {
       "id": "p0898",
