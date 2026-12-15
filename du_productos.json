@@ -2687,7 +2687,7 @@
       "subcategoria": "Accesorios de pestañas",
       "descripcion": "Pinza tipo L para volumen.",
       "imagen": "img/pestanas/PINZA-64_0.png",
-      "agotado": false,
+      "agotado": true,
       "colores": [
         "img/pestanas/PINZA-64_0.png",
         "img/pestanas/PINZA-64.webp"
@@ -5155,7 +5155,7 @@
       "subcategoria": "Cepillos y peinillas",
       "descripcion": "Cepillo térmico.",
       "imagen": "img/accesorios/43R.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0532",
