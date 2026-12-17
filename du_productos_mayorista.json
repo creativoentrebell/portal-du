@@ -4729,7 +4729,7 @@
       "subcategoria": "Brochas, pinceles y accesorios",
       "descripcion": "Pomy blender.",
       "imagen": "img/accesorios/POM3019 1.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0495",
@@ -4998,7 +4998,7 @@
       "subcategoria": "Cepillos y peinillas",
       "descripcion": "Cepillo mini Sai.",
       "imagen": "img/accesorios/CEP3151.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0518",
