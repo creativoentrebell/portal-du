@@ -557,7 +557,7 @@
       "subcategoria": "Pestañas de fácil aplicación",
       "descripcion": "Pestañas cluster classic CFC05.",
       "imagen": "img/pestanas/CFC05.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0036",
@@ -5144,7 +5144,7 @@
       "subcategoria": "Cepillos y peinillas",
       "descripcion": "Cepillo térmico.",
       "imagen": "img/accesorios/43A.webp",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0531",
@@ -5323,7 +5323,7 @@
       "subcategoria": "Cuidado del cabello",
       "descripcion": "Accesorio doble de satín para cabello.",
       "imagen": "img/accesorios/SDOBLEL AZUL.webp",
-      "agotado": false,
+      "agotado": true,
       "colores": [
         "img/accesorios/SDOBLEL AZUL.webp",
         "img/accesorios/SDOBLEL CHAMPAGNE.webp",
